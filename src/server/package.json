@@ -1,0 +1,12 @@
+{
+  "name": "@notification/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "node src/index.cjs"
+  },
+  "dependencies": {
+    "ws": "^8.20.0"
+  }
+}

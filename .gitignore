@@ -1,0 +1,14 @@
+node_modules/
+
+*.log
+*.err.log
+
+src/web/dist/
+
+src/android/.gradle/
+src/android/build/
+src/android/app/build/
+src/android/local.properties
+
+.DS_Store
+Thumbs.db

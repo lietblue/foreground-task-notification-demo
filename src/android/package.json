@@ -1,0 +1,9 @@
+{
+  "name": "@notification/android",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "gradlew.bat assembleDebug",
+    "deploy": "gradlew.bat installDebug"
+  }
+}

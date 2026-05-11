@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Notification Demo</string>
+    <string name="title_activity_main">Notification Demo</string>
+    <string name="messages_title">Messages</string>
+    <string name="start_service">Start service</string>
+    <string name="stop_service">Stop service</string>
+    <string name="notification_settings">Notification settings</string>
+    <string name="ready">Ready</string>
+    <string name="no_messages">No messages yet.</string>
+    <string name="message_meta">%1$s  %2$s</string>
+    <string name="status_format">Status: %1$s</string>
+</resources>
